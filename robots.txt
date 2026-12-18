@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://vertextechnologiesatara.com
+Sitemap: https://vertextechnologiesatara.com/sitemap.xml
